@@ -11,6 +11,11 @@ export const getNote = async (id: number): Promise<Note> => {
   return response.data;
 };
 
+export const createNote = async (note: Omit<Note, 'id' | 'createdAt'>): Promise<Note> => {
+  const response = await api.post<Note>('/notes', note);
+  return response.data;
+};
+
 export const updateNote = async (id: number, updatedNote: Note): Promise<boolean> => {
   await api.put(`/notes/${id}`, updatedNote);
   return true;
