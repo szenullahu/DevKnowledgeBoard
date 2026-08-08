@@ -15,6 +15,7 @@
     "format": "prettier --write --experimental-cli src/"
   },
   "dependencies": {
+    "@azure/msal-browser": "^5.18.0",
     "@popperjs/core": "^2.11.8",
     "axios": "^1.19.0",
     "bootstrap": "^5.3.8",
